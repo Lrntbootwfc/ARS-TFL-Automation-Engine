@@ -1,0 +1,47 @@
+{
+    "name": "Demographics Summary Table",
+    "version": "1.0",
+    "reportingEvent": {
+        "id": "demographics_report",
+        "label": "Summary of Subject Demographics",
+        "description": "Report detailing demographic characteristics by treatment arm.",
+        "analyses": [
+            {
+                "groupingFactors": [
+                    {
+                        "name": "TRT01A",
+                        "label": "Treatment Arm",
+                        "type": "categorical"
+                    }
+                ],
+                "variableGroups": [
+                    {
+                        "name": "AGE",
+                        "label": "Age",
+                        "type": "continuous",
+                        "statistics": [
+                            "mean",
+                            "std"
+                        ]
+                    },
+                    {
+                        "name": "SEX",
+                        "label": "Sex",
+                        "type": "categorical",
+                        "statistics": [
+                            "n",
+                            "pct"
+                        ]
+                    }
+                ],
+                "display": {
+                    "title": "Table 1: Summary of Subject Demographics",
+                    "footnotes": [
+                        "Percentages are based on non-missing values",
+                        "Treatment arms compared using appropriate statistical tests"
+                    ]
+                }
+            }
+        ]
+    }
+}
